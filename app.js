@@ -1011,15 +1011,15 @@ const BASE_DATA_URL = "./forms/"; // Same-origin only: blocked from arbitrary ex
 
                 // 16. Pay My Super Into Cbus (Employer Choice)
                 'I-want-my-super-paid-into-Cbus.pdf': {
-                    '8039653-Given_Names': gn,
-                    '8039653-Family_Name': fn,
-                    '8039653-member_number': mNo,
-                    '8039653-TFN1': tfn.substring(0, 3),
-                    '8039653-TFN2': tfn.substring(3, 6),
-                    '8039653-TFN3': tfn.substring(6, 9),
-                    '8039778-Sign_Date_Day': curD,
-                    '8039778-Sign_Date_Month': curM,
-                    '8039778-Sign_Date_Year': curYY
+                    'Given names': gn,
+                    'Family name': fn,
+                    'Cbus member number': mNo,
+                    'TFN1': tfn.substring(0, 3),
+                    'TFN2': tfn.substring(3, 6),
+                    'TFN3': tfn.substring(6, 9),
+                    'Signature date DD': curD,
+                    'Signature date MM': curM,
+                    'Signature date YY': curYY
                 },
 
                 // 17. Set Up Corporate Super Account

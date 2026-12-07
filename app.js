@@ -759,8 +759,8 @@ const BASE_DATA_URL = "./forms/"; // Same-origin only: blocked from arbitrary ex
                 // 6. Compassionate Grounds Benefit Payment Application
                 'Compassionate-Grounds-form.pdf': {
                     'Member number': mNo,
-                    'First names': gn,
-                    'Last name': fn,
+                    'Given names': gn,
+                    'Family name': fn,
                     'Date of birth day': d,
                     'Date of birth month': m,
                     'Date of birth year': y,
@@ -957,7 +957,7 @@ const BASE_DATA_URL = "./forms/"; // Same-origin only: blocked from arbitrary ex
 
                 // 14. Combine Your Super into Cbus
                 'Combine-Form.pdf': {
-                    'Given names': gn,
+                    'First names': gn,
                     'Family name': fn,
                     'Date of birth day': d,
                     'Date of birth month': m,
@@ -970,7 +970,7 @@ const BASE_DATA_URL = "./forms/"; // Same-origin only: blocked from arbitrary ex
                     'Telephone home': homeArea,
                     'Telephone home1': homePrefix,
                     'Telephone home2': homeSuffix,
-                    'mobile1': mob,
+                    'Telephone mobile': mob,
                     'TFN1': tfn.substring(0, 3),
                     'TFN2': tfn.substring(3, 6),
                     'TFN3': tfn.substring(6, 9),
@@ -1336,25 +1336,25 @@ const BASE_DATA_URL = "./forms/"; // Same-origin only: blocked from arbitrary ex
 
                 // 27. Income Stream Withdrawal or Rollover
                 'SIS-Withdrawal-Form.pdf': {
-                    'Cbus member number': mNo,
-                    'Given names': gn,
+                    'Member number': mNo,
+                    'First names': gn,
                     'Family name': fn,
                     'Date of birth day': d,
                     'Date of birth month': m,
                     'Date of birth year': y,
-                    'Street Number Name': addr,
+                    'Street Number': addr,
                     'Suburb/town': sub,
                     'State': st,
                     'Postcode': pc,
-                    'Postal address': postalAddr,
-                    'Suburb/town postal': postalSub,
-                    'State postal': postalSt,
-                    'Postcode postal': postalPc,
-                    'email address': eml,
+                    'Postal Address if different': postalAddr,
+                    'Suburb/town 2': postalSub,
+                    'State 2': postalSt,
+                    'Postcode 2': postalPc,
+                    'Email address': eml,
                     'Telephone home': homeArea,
                     'Telephone home1': homePrefix,
                     'Telephone home2': homeSuffix,
-                    'Mobile number 1': mob,
+                    'Telephone mobile': mob,
                     'S8 DD': curD,
                     'S8 MM': curM,
                     'S8 yyyy': curYY 
